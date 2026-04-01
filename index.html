@@ -1,0 +1,786 @@
+<!doctype html>
+<html class="light" lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Presentación | Montserrat Espinoza</title>
+
+    <link rel="icon" type="image/png" href="assets/img/monito.png" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="assets/css/styles.css" rel="stylesheet" />
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#f76e8b",
+              navbar: "#919191",
+              "nav-bg": "#919191",
+              "nav-text": "#f1f0f6",
+              "nav-hover": "#c59a86",
+              "nav-control": "#dedbea",
+              "background-light": "#f5f4ee",
+              "background-dark": "#1f1f1f",
+              "card-light": "#ffffff",
+              "card-dark": "#2a2a2a",
+              "accent-green": "#99a888",
+              "secondary-brown": "#c59a86",
+              "hover-brown": "#9b5e4a",
+              "hero-accent": "#93a383",
+              "badge-hire": "#dedbea",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body
+    class="bg-background-light dark:bg-background-dark text-[#1f1f1f] dark:text-[#f5f4ee] font-display transition-colors duration-300"
+  >
+    <header
+      class="sticky top-0 z-50 w-full bg-nav-bg text-nav-text border-b border-black/10 backdrop-blur-md"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-full overflow-hidden border border-white/20 bg-white/10"
+          >
+            <img
+              src="assets/img/monito.png"
+              alt="Logo musical"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <span class="text-lg font-extrabold tracking-tight"
+            >Presentación</span
+          >
+        </div>
+
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            class="text-sm font-medium text-nav-text/90 hover:text-nav-hover transition-colors"
+            href="#home"
+            data-i18n="nav.home"
+            >Inicio</a
+          >
+          <a
+            class="text-sm font-medium text-nav-text/90 hover:text-nav-hover transition-colors"
+            href="#about"
+            data-i18n="nav.about"
+            >Sobre mí</a
+          >
+          <a
+            class="text-sm font-medium text-nav-text/90 hover:text-nav-hover transition-colors"
+            href="#experience"
+            data-i18n="nav.experience"
+            >Experiencia</a
+          >
+          <a
+            class="text-sm font-medium text-nav-text/90 hover:text-nav-hover transition-colors"
+            href="#projects"
+            data-i18n="nav.projects"
+            >Proyectos</a
+          >
+          <a
+            class="text-sm font-medium text-nav-text/90 hover:text-nav-hover transition-colors"
+            href="#contact"
+            data-i18n="nav.contact"
+            >Contacto</a
+          >
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button
+            id="langToggle"
+            type="button"
+            class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg hover:bg-badge-hire/20 transition-colors text-xs font-bold uppercase tracking-wider"
+          >
+            <span class="material-symbols-outlined text-sm">translate</span>
+            EN/ES
+          </button>
+
+          <button
+            id="themeToggle"
+            type="button"
+            class="p-2 rounded-lg dark:bg-white/5 hover:bg-badge-hire/20 transition-colors"
+            aria-label="Cambiar tema"
+          >
+            <span class="material-symbols-outlined dark:hidden">dark_mode</span>
+            <span class="material-symbols-outlined hidden dark:block"
+              >light_mode</span
+            >
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6">
+      <section class="py-16 md:py-24" id="home">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="w-full md:w-1/2 flex flex-col gap-8 order-2 md:order-1">
+            <div class="space-y-4">
+              <span
+                class="px-3 py-1 text-xs font-semibold bg-badge-hire text-[#3f3f4f] rounded-full uppercase tracking-widest"
+                data-i18n="hero.badge"
+              >
+                Disponible para oportunidades
+              </span>
+
+              <h1
+                class="text-4xl md:text-6xl font-black leading-tight tracking-tighter"
+                data-i18n="hero.title"
+              >
+                Música, contenido y exploración digital.
+              </h1>
+
+              <p
+                class="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-lg leading-relaxed"
+                data-i18n="hero.text"
+              >
+                Soy una apasionada por la música, el descubrimiento de artistas
+                y la forma en que la música puede comunicarse de manera cercana,
+                auténtica y creativa a través de lo digital.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a
+                class="flex items-center justify-center bg-secondary-brown text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-hover-brown transition-colors shadow-lg shadow-secondary-brown/30"
+                href="#projects"
+                data-i18n="hero.projects"
+              >
+                Ver proyectos
+              </a>
+
+              <a
+                class="flex items-center justify-center bg-secondary-brown text-white px-8 py-4 rounded-lg font-bold text-base hover:bg-hover-brown transition-all"
+                href="assets/docs/Montserrat_Flores_CV.pdf"
+                download
+                data-i18n="hero.cv"
+              >
+                Descargar CV
+              </a>
+            </div>
+          </div>
+
+          <div class="w-full md:w-1/2 order-1 md:order-2">
+            <div class="relative">
+              <div
+                class="relative aspect-square w-full max-w-[410px] mx-auto overflow-hidden rounded-2xl bg-card-light dark:bg-card-dark border border-black/5 dark:border-white/5 shadow-2xl"
+              >
+                <img
+                  class="w-full h-full object-cover"
+                  alt="Foto de Montserrat"
+                  src="assets/img/img_cv.jpeg"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-20 border-t border-black/5 dark:border-white/5"
+        id="about"
+      >
+        <div class="max-w-3xl">
+          <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+            <span class="w-8 h-[2px] bg-primary"></span>
+            <span data-i18n="about.title">Sobre mí</span>
+          </h2>
+
+          <div
+            class="space-y-6 text-lg leading-relaxed text-neutral-600 dark:text-neutral-400"
+          >
+            <p data-i18n="about.p1">
+              Me interesa la música, el descubrimiento de artistas y la manera
+              en que se construye una identidad a través del contenido digital.
+              Siempre estoy escuchando sonidos nuevos, armando playlists y
+              observando cómo una propuesta musical puede conectar con distintas
+              personas.
+            </p>
+
+            <p data-i18n="about.p2">
+              Además de mi interés por la curaduría y la comunicación, cuento
+              con experiencia en atención al cliente, procesos administrativos y
+              trabajo con sistemas, lo que me ha permitido desarrollar
+              organización, adaptabilidad y una forma de trabajo ordenada.
+              También he complementado mi perfil con formación en desarrollo
+              web, inteligencia artificial y programación en Python.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-20 border-t border-black/5 dark:border-white/5"
+        id="experience"
+      >
+        <h2 class="text-3xl font-bold mb-12 flex items-center gap-3">
+          <span class="w-8 h-[2px] bg-primary"></span>
+          <span data-i18n="experience.title">Experiencia & Educación</span>
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-12 items-stretch">
+          <div class="space-y-8">
+            <h3
+              class="text-xl font-bold text-accent-green flex items-center gap-2"
+            >
+              <span class="material-symbols-outlined">work</span>
+              <span data-i18n="experience.work">Experiencia</span>
+            </h3>
+
+            <div class="relative border-l-2 border-primary/20 space-y-10 ml-6">
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="job1.dates"
+                      >Sep 2024 — Ene 2025</span
+                    >
+                    <h4 class="text-lg font-bold mt-1" data-i18n="job1.title">
+                      Asistente Administrativa
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="job1.company"
+                    >
+                      Falabella
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="job1.description"
+                  >
+                    Elaboración de informes administrativos, apoyo en
+                    inventarios, uso de Atlas y atención a clientes en procesos
+                    de distribución y devoluciones.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="job2.dates"
+                      >Jun 2019 — Jul 2024</span
+                    >
+                    <h4 class="text-lg font-bold mt-1" data-i18n="job2.title">
+                      Administrativa y Vendedora
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="job2.company"
+                    >
+                      Ferretería Zona Franca
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="job2.description"
+                  >
+                    Gestión de facturación, pagos a proveedores, atención a
+                    clientes, ventas técnicas, control de stock y seguimiento
+                    administrativo.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="job3.dates"
+                      >Jun 2019 — Ago 2019</span
+                    >
+                    <h4 class="text-lg font-bold mt-1" data-i18n="job3.title">
+                      Asistente de Atención
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="job3.company"
+                    >
+                      Integramédica
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="job3.description"
+                  >
+                    Atención a clientes, venta de bonos médicos, manejo de SAP y
+                    coordinación de agendas médicas.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-8">
+            <h3
+              class="text-xl font-bold text-accent-green flex items-center gap-2"
+            >
+              <span class="material-symbols-outlined">school</span>
+              <span data-i18n="experience.education">Educación</span>
+            </h3>
+
+            <div class="relative border-l-2 border-primary/20 space-y-10 ml-6">
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="education1.date"
+                      >2025 — actual</span
+                    >
+                    <h4
+                      class="text-lg font-bold mt-1"
+                      data-i18n="education1.title"
+                    >
+                      Bootcamp Python
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="education1.company"
+                    >
+                      Talento Digital para Chile
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="education1.description"
+                  >
+                    En curso.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="education2.date"
+                      >2025</span
+                    >
+                    <h4
+                      class="text-lg font-bold mt-1"
+                      data-i18n="education2.title"
+                    >
+                      Bootcamp Inteligencia Artificial
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="education2.company"
+                    >
+                      Samsung Innovation Campus
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="education2.description"
+                  >
+                    Formación certificada de 260 horas.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="education3.date"
+                      >2025</span
+                    >
+                    <h4
+                      class="text-lg font-bold mt-1"
+                      data-i18n="education3.title"
+                    >
+                      Bootcamp Desarrollo Web Full Stack
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="education3.company"
+                    >
+                      Universidad del Desarrollo
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="education3.description"
+                  >
+                    Formación certificada de 280 horas.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="education4.date"
+                      >2019</span
+                    >
+                    <h4
+                      class="text-lg font-bold mt-1"
+                      data-i18n="education4.title"
+                    >
+                      Inglés A2
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="education4.company"
+                    >
+                      Cambridge Assessment English - Instituto Chileno Británico
+                      de Cultura
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="education4.description"
+                  >
+                    Certificación Cambridge English – ESOL International.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div
+                  class="absolute -left-[26px] top-1 w-4 h-4 rounded-full bg-primary/40 border-4 border-background-light dark:border-background-dark"
+                ></div>
+                <div
+                  class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm min-h-[200px] flex flex-col justify-between mx-auto w-[95%]"
+                >
+                  <div>
+                    <span
+                      class="text-sm font-bold text-primary"
+                      data-i18n="education5.date"
+                      >2017 — 2018</span
+                    >
+                    <h4
+                      class="text-lg font-bold mt-1"
+                      data-i18n="education5.title"
+                    >
+                      Técnico en Administración de Empresas
+                    </h4>
+                    <p
+                      class="text-sm text-neutral-500 mb-3"
+                      data-i18n="education5.company"
+                    >
+                      Colegio San Cayetano
+                    </p>
+                  </div>
+                  <p
+                    class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                    data-i18n="education5.description"
+                  >
+                    Mención en Recursos Humanos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-20 border-t border-black/5 dark:border-white/5"
+        id="projects"
+      >
+        <h2 class="text-3xl font-bold mb-12 flex items-center gap-3">
+          <span class="w-8 h-[2px] bg-primary"></span>
+          <span data-i18n="projects.title">Proyectos</span>
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="group flex flex-col bg-card-light dark:bg-card-dark rounded-xl overflow-hidden border border-black/5 dark:border-white/5 transition-all hover:-translate-y-2 hover:shadow-xl"
+          >
+            <div
+              class="aspect-video relative overflow-hidden bg-neutral-200 dark:bg-neutral-800"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                alt="Proyecto Random Generador Musical"
+                src="assets/img/random-music.png"
+              />
+              <div
+                class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4"
+              >
+                <a
+                  class="p-2 bg-white rounded-full text-primary hover:scale-110 transition-transform"
+                  href="https://proyecto-5-musica.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="material-symbols-outlined">link</span>
+                </a>
+                <a
+                  class="p-2 bg-white rounded-full text-primary hover:scale-110 transition-transform"
+                  href="https://github.com/MontseEF/proyecto-5?tab=readme-ov-file"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="material-symbols-outlined">code</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <h4 class="text-xl font-bold" data-i18n="project1.title">
+                Generador Musical Random
+              </h4>
+              <p
+                class="text-sm text-neutral-600 dark:text-neutral-400"
+                data-i18n="project1.description"
+              >
+                Proyecto interactivo para explorar combinaciones y estilos
+                musicales.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >React + Vite</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >JavaScript</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >Fetch API</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group flex flex-col bg-card-light dark:bg-card-dark rounded-xl overflow-hidden border border-black/5 dark:border-white/5 transition-all hover:-translate-y-2 hover:shadow-xl"
+          >
+            <div
+              class="aspect-video relative overflow-hidden bg-neutral-200 dark:bg-neutral-800"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                alt="TikTok musical"
+                src="assets/img/tiktok-cover.png"
+              />
+              <div
+                class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4"
+              >
+                <a
+                  class="p-2 bg-white rounded-full text-primary hover:scale-110 transition-transform"
+                  href="https://www.tiktok.com/@un_jatito?_r=1&_t=ZS-95AH8x2Cu5V"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="material-symbols-outlined">link</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <h4 class="text-xl font-bold" data-i18n="project2.title">
+                Contenido musical en TikTok
+              </h4>
+              <p
+                class="text-sm text-neutral-600 dark:text-neutral-400"
+                data-i18n="project2.description"
+              >
+                Espacio de descubrimiento, recomendaciones y contenido en torno
+                a la música.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >Contenido</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >Curaduría</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >Música</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group flex flex-col bg-card-light dark:bg-card-dark rounded-xl overflow-hidden border border-black/5 dark:border-white/5 transition-all hover:-translate-y-2 hover:shadow-xl"
+          >
+            <div
+              class="aspect-video relative overflow-hidden bg-neutral-200 dark:bg-neutral-800"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                alt="Proyecto en construcción"
+                src="assets/img/en-construccion.jpg"
+              />
+              <div
+                class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4"
+              >
+                <span
+                  class="px-4 py-2 bg-white rounded-full text-primary font-semibold text-sm"
+                  data-i18n="project3.coming"
+                >
+                  Próximamente
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <h4 class="text-xl font-bold" data-i18n="project3.title">
+                Sitio web en desarrollo
+              </h4>
+              <p
+                class="text-sm text-neutral-600 dark:text-neutral-400"
+                data-i18n="project3.description"
+              >
+                Proyecto en construcción para una propuesta vinculada a música y
+                presencia digital.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >HTML</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >CSS</span
+                >
+                <span
+                  class="text-[10px] px-2 py-0.5 rounded bg-primary/10 text-primary font-bold uppercase tracking-wider"
+                  >Diseño</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-20 border-t border-black/5 dark:border-white/5"
+        id="contact"
+      >
+        <div class="max-w-3xl mx-auto text-center space-y-10">
+          <h2 class="text-3xl font-bold flex items-center justify-center gap-3">
+            <span class="w-8 h-[2px] bg-primary"></span>
+            <span data-i18n="contact.title">Contacto</span>
+          </h2>
+
+          <p
+            class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed"
+            data-i18n="contact.text"
+          >
+            Si quieres contactarme para una oportunidad, colaboración o proyecto
+            relacionado con música y contenido, puedes hacerlo directamente a
+            través de estos medios.
+          </p>
+
+          <div class="flex flex-wrap justify-center gap-6 max-w-2xl mx-auto">
+            <div
+              class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm text-center w-full md:w-[300px]"
+            >
+              <span class="material-symbols-outlined text-3xl text-primary mb-3"
+                >mail</span
+              >
+              <p class="font-semibold">Email</p>
+              <a
+                href="mailto:monfloresespinoza29@gmail.com"
+                class="text-sm text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors break-all"
+              >
+                monfloresespinoza29@gmail.com
+              </a>
+            </div>
+
+            <div
+              class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-black/5 dark:border-white/5 shadow-sm text-center w-full md:w-[300px]"
+            >
+              <span class="material-symbols-outlined text-3xl text-primary mb-3"
+                >music_note</span
+              >
+              <p class="font-semibold">TikTok</p>
+              <a
+                href="https://www.tiktok.com/@un_jatito?_r=1&_t=ZS-95AH8x2Cu5V"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors"
+              >
+                @un_jatito
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
